@@ -1,0 +1,5 @@
+body { font-family: 'Segoe UI', sans-serif; padding: 50px; line-height: 1.6; color: #333; }
+nav { background: #eee; padding: 10px; border-radius: 5px; margin-bottom: 20px; }
+nav a { color: #0070f3; text-decoration: none; font-weight: bold; }
+h1 { color: #0070f3; }
+code { background: #fffbdd; padding: 2px 5px; border-radius: 3px; }
